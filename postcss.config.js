@@ -1,6 +1,7 @@
-module.exports = {
+// postcss.config.mjs
+export default {
   plugins: {
-    tailwindcss: {},
-    autoprefixer: {},
+    '@tailwindcss/postcss': {}, // Hata veren kısım burasıydı
+    'autoprefixer': {},
   },
 }
